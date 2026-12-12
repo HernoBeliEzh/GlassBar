@@ -1,0 +1,220 @@
+# ru|en|de|es|fr|it|pt|zh
+Главная|Home|Startseite|Inicio|Accueil|Home|Início|主页
+Добро пожаловать|Welcome|Willkommen|Te damos la bienvenida|Bienvenue|Benvenuto|Boas-vindas|欢迎使用
+Панель включена|Dock is on|Leiste aktiv|Barra activa|Barre activée|Barra attiva|Barra ativa|程序坞已开启
+Используется панель Windows|Windows taskbar is on|Windows-Taskleiste aktiv|Barra de Windows activa|Barre Windows activée|Barra di Windows attiva|Barra do Windows ativa|正在使用 Windows 任务栏
+Качество эффектов|Visual quality|Effektqualität|Calidad visual|Qualité visuelle|Qualità visiva|Qualidade visual|视觉质量
+Выберите качество эффектов|Choose your visual quality|Effektqualität wählen|Elige la calidad visual|Choisissez la qualité visuelle|Scegli la qualità visiva|Escolha a qualidade visual|选择视觉质量
+Рекомендуем|Recommended|Empfohlen|Recomendado|Recommandé|Consigliato|Recomendado|推荐
+Запустить GlassBar|Start GlassBar|GlassBar starten|Iniciar GlassBar|Lancer GlassBar|Avvia GlassBar|Iniciar GlassBar|启动 GlassBar
+Применить|Apply|Anwenden|Aplicar|Appliquer|Applica|Aplicar|应用
+Чем больше эффектов, тем выше нагрузка на видеокарту.|More effects increase GPU load.|Mehr Effekte erhöhen die GPU-Last.|Más efectos aumentan la carga de la GPU.|Plus il y a d’effets, plus le GPU est sollicité.|Più effetti aumentano il carico della GPU.|Mais efeitos aumentam a carga da GPU.|特效越多，显卡负载越高。
+Стекло без размытия, переходы и спектр до 30 кадров/с|Glass without blur, transitions and a spectrum up to 30 fps|Glas ohne Unschärfe, Übergänge und Spektrum bis 30 fps|Cristal sin desenfoque, transiciones y espectro de hasta 30 fps|Verre sans flou, transitions et spectre jusqu’à 30 i/s|Vetro senza sfocatura, transizioni e spettro fino a 30 fps|Vidro sem desfoque, transições e espectro de até 30 fps|无模糊玻璃、过渡动画和最高 30 帧的频谱
+Жидкое стекло, блики за курсором и плавный спектр|Liquid glass, highlights that follow the pointer and a smooth spectrum|Flüssiges Glas, Lichtreflexe am Mauszeiger und flüssiges Spektrum|Cristal líquido, reflejos que siguen al cursor y espectro fluido|Verre liquide, reflets au passage du curseur et spectre fluide|Vetro liquido, riflessi al passaggio del cursore e spettro fluido|Vidro líquido, reflexos que seguem o cursor e espectro fluido|液态玻璃、跟随光标的高光和流畅的频谱
+Видеокарта не определена|GPU not detected|GPU nicht erkannt|GPU no detectada|Carte graphique non détectée|GPU non rilevata|GPU não detectada|未检测到显卡
+ОЗУ|RAM|RAM|RAM|RAM|RAM|RAM|内存
+ГБ|GB|GB|GB|Go|GB|GB|GB
+Потоки ЦП|CPU threads|CPU-Threads|Hilos de CPU|Threads CPU|Thread CPU|Threads da CPU|CPU 线程
+Без размытия, анимаций и спектра|Disables blur, motion and the spectrum|Ohne Unschärfe, Animationen und Spektrum|Sin desenfoque, animaciones ni espectro|Sans flou, animations ni spectre|Senza sfocatura, animazioni o spettro|Sem desfoque, animações ou espectro|关闭模糊、动画和频谱效果
+Язык интерфейса|Display language|Anzeigesprache|Idioma de la interfaz|Langue de l’interface|Lingua dell’interfaccia|Idioma da interface|界面语言
+Обновления|Updates|Updates|Actualizaciones|Mises à jour|Aggiornamenti|Atualizações|更新
+Обновить|Update|Aktualisieren|Actualizar|Mettre à jour|Aggiorna|Atualizar|更新
+Проверить|Check|Prüfen|Buscar|Vérifier|Controlla|Verificar|检查
+Автообновление|Automatic updates|Automatische Updates|Actualización automática|Mises à jour automatiques|Aggiornamenti automatici|Atualizações automáticas|自动更新
+Скачивать обновления и перезапускать GlassBar|Download updates and restart GlassBar|Updates laden und GlassBar neu starten|Descargar y reiniciar GlassBar|Télécharger et redémarrer GlassBar|Scarica e riavvia GlassBar|Baixar e reiniciar o GlassBar|下载更新并重启 GlassBar
+Источник обновлений не задан|No update source configured|Keine Updatequelle konfiguriert|Sin fuente de actualización|Source non configurée|Origine non configurata|Fonte não configurada|未配置更新源
+Установите GlassBar через Setup|Run GlassBar Setup to enable updates|GlassBar über Setup installieren|Instala GlassBar con Setup|Installer GlassBar avec Setup|Installa GlassBar con Setup|Instale o GlassBar pelo Setup|请通过安装程序安装 GlassBar
+Проверка…|Checking…|Prüfung…|Buscando…|Vérification…|Verifica…|Verificando…|正在检查…
+Ошибка проверки|Update failed. Try again.|Update fehlgeschlagen|Error de actualización|Échec de la mise à jour|Aggiornamento non riuscito|Erro ao atualizar|更新失败，请重试
+Установлена последняя версия|Up to date|Auf dem neuesten Stand|Al día|À jour|Versione aggiornata|Versão atualizada|已是最新版本
+Доступно обновление|Update available|Update verfügbar|Actualización disponible|Mise à jour disponible|Aggiornamento disponibile|Atualização disponível|有可用更新
+Загрузка…|Downloading…|Download…|Descargando…|Téléchargement…|Download…|Baixando…|正在下载…
+Настройки|Settings|Einstellungen|Ajustes|Paramètres|Impostazioni|Configurações|设置
+Настройки GlassBar|GlassBar settings|GlassBar-Einstellungen|Ajustes de GlassBar|Paramètres de GlassBar|Impostazioni GlassBar|Configurações do GlassBar|GlassBar 设置
+Оформление|Appearance|Design|Apariencia|Apparence|Aspetto|Aparência|外观
+Мониторы|Displays|Bildschirme|Pantallas|Écrans|Schermi|Telas|显示器
+Панель|Dock|Leiste|Barra|Barre|Barra|Barra|程序坞
+Приложения|Apps|Apps|Aplicaciones|Applications|App|Aplicativos|应用
+Игры|Games|Spiele|Juegos|Jeux|Giochi|Jogos|游戏
+Виджеты|Widgets|Widgets|Widgets|Widgets|Widget|Widgets|小组件
+Выйти из GlassBar|Quit GlassBar|GlassBar beenden|Salir de GlassBar|Quitter GlassBar|Esci da GlassBar|Sair do GlassBar|退出 GlassBar
+Выйти|Quit|Beenden|Salir|Quitter|Esci|Sair|退出
+Назад в Super|Back to Super|Zurück zu Super|Volver a Super|Retour à Super|Torna a Super|Voltar ao Super|返回 Super
+Чистое стекло|Clear glass|Klarglas|Cristal transparente|Verre transparent|Vetro trasparente|Vidro transparente|透明玻璃
+Основной экран|Primary display|Hauptbildschirm|Pantalla principal|Écran principal|Schermo principale|Tela principal|主显示器
+Дополнительный экран|Secondary display|Zweitbildschirm|Pantalla secundaria|Écran secondaire|Schermo secondario|Tela secundária|副显示器
+Без панели|No dock|Keine Leiste|Sin barra|Sans barre|Nessuna barra|Sem barra|无任务栏
+Панель Windows|Windows taskbar|Windows-Taskleiste|Barra de Windows|Barre Windows|Barra di Windows|Barra do Windows|Windows 任务栏
+Жемчуг|Pearl|Perle|Perla|Perle|Perla|Pérola|珍珠
+Графит|Graphite|Graphit|Grafito|Graphite|Grafite|Grafite|石墨
+Лёд|Ice|Eis|Hielo|Glace|Ghiaccio|Gelo|冰川
+Шалфей|Sage|Salbei|Salvia|Sauge|Salvia|Sálvia|鼠尾草
+Янтарь|Amber|Bernstein|Ámbar|Ambre|Ambra|Âmbar|琥珀
+Сакура|Sakura|Sakura|Sakura|Sakura|Sakura|Sakura|樱花
+Лаванда|Lavender|Lavendel|Lavanda|Lavande|Lavanda|Lavanda|薰衣草
+Кобальт|Cobalt|Kobalt|Cobalto|Cobalt|Cobalto|Cobalto|钴蓝
+Малахит|Malachite|Malachit|Malaquita|Malachite|Malachite|Malaquita|孔雀石
+Бордо|Burgundy|Bordeaux|Burdeos|Bordeaux|Bordeaux|Bordô|酒红
+Дым|Smoke|Rauch|Humo|Fumée|Fumo|Fumaça|烟灰
+Полночь|Midnight|Mitternacht|Medianoche|Minuit|Mezzanotte|Meia-noite|午夜
+Сворачивать панель в линию|Collapse dock to a line|Leiste zur Linie verkleinern|Reducir la barra a una línea|Réduire la barre en ligne|Riduci la barra a una linea|Reduzir a barra a uma linha|将程序坞收起为细线
+Спектр музыки на линии|Audio spectrum on the line|Audiospektrum auf der Linie|Espectro de audio en la línea|Spectre audio sur la ligne|Spettro audio sulla linea|Espectro de áudio na linha|在细线上显示音频频谱
+Элементы|Items|Elemente|Elementos|Éléments|Elementi|Itens|项目
+Значки приложений|App icons|App-Symbole|Iconos de apps|Icônes des applis|Icone delle app|Ícones de apps|应用图标
+Поиск приложений|Search apps|Apps suchen|Buscar apps|Rechercher des applis|Cerca app|Pesquisar apps|搜索应用
+Системный трей|System tray|Infobereich|Bandeja del sistema|Zone de notification|Area di notifica|Bandeja do sistema|系统托盘
+Звук и яркость|Sound and brightness|Ton und Helligkeit|Sonido y brillo|Son et luminosité|Audio e luminosità|Som e brilho|声音和亮度
+Подключения|Connections|Verbindungen|Conexiones|Connexions|Connessioni|Conexões|连接
+Часы|Clock|Uhr|Reloj|Horloge|Orologio|Relógio|时钟
+Свёрнутая линия|Collapsed line|Reduzierte Linie|Línea contraída|Ligne réduite|Linea ridotta|Linha recolhida|收起的细线
+Развёрнутая панель|Expanded dock|Erweiterte Leiste|Barra expandida|Barre déployée|Barra espansa|Barra expandida|展开的程序坞
+Ширина линии|Line width|Linienbreite|Ancho de línea|Largeur de ligne|Larghezza linea|Largura da linha|线宽
+Толщина линии|Line thickness|Linienstärke|Grosor de línea|Épaisseur de ligne|Spessore linea|Espessura da linha|线条粗细
+Непрозрачность линии|Line opacity|Deckkraft der Linie|Opacidad de línea|Opacité de ligne|Opacità linea|Opacidade da linha|线条不透明度
+Высота спектра|Spectrum height|Spektrumhöhe|Altura del espectro|Hauteur du spectre|Altezza spettro|Altura do espectro|频谱高度
+Время раскрытия|Opening duration|Öffnungsdauer|Duración de apertura|Durée d’ouverture|Tempo di apertura|Tempo de abertura|展开用时
+ мс| ms| ms| ms| ms| ms| ms| 毫秒
+Высота панели|Dock height|Leistenhöhe|Altura de barra|Hauteur de barre|Altezza barra|Altura da barra|程序坞高度
+Отступ снизу|Bottom gap|Abstand unten|Margen inferior|Marge inférieure|Margine inferiore|Margem inferior|底部间距
+Максимальная ширина|Maximum width|Maximale Breite|Ancho máximo|Largeur maximale|Larghezza massima|Largura máxima|最大宽度
+Плотность оттенка|Tint strength|Farbstärke|Intensidad de color|Intensité de teinte|Intensità colore|Intensidade da cor|着色强度
+Яркость бликов|Highlight brightness|Glanzstärke|Brillo de reflejos|Intensité des reflets|Luminosità riflessi|Brilho dos reflexos|高光亮度
+Свернуть через|Collapse after|Einklappen nach|Contraer tras|Réduire après|Riduci dopo|Recolher após|自动收起延迟
+ с| s| s| s| s| s| s| 秒
+Вернуть исходные значения|Restore defaults|Standardwerte|Restablecer valores|Valeurs par défaut|Ripristina valori|Restaurar padrões|恢复默认值
+Сбросить линию|Reset line|Linie zurücksetzen|Restablecer línea|Réinitialiser la ligne|Ripristina linea|Redefinir linha|重置细线
+Сбросить панель|Reset dock|Leiste zurücksetzen|Restablecer barra|Réinitialiser la barre|Ripristina barra|Redefinir barra|重置程序坞
+Настроить|Configure|Einrichten|Configurar|Configurer|Configura|Configurar|配置
+Папка виджетов|Widget folder|Widget-Ordner|Carpeta de widgets|Dossier des widgets|Cartella widget|Pasta de widgets|小组件文件夹
+Открыть папку виджетов|Open widget folder|Widget-Ordner öffnen|Abrir carpeta de widgets|Ouvrir le dossier des widgets|Apri cartella widget|Abrir pasta de widgets|打开小组件文件夹
+Найти новые виджеты|Find new widgets|Neue Widgets suchen|Buscar widgets|Chercher des widgets|Cerca widget|Buscar widgets|查找新组件
+Поместите папку расширения в каталог виджетов и нажмите «Обновить». Устанавливайте только проверенные DLL.|Copy the plugin folder into the widget folder and click Update. Only install trusted DLLs.|Erweiterung in den Widget-Ordner kopieren und auf Aktualisieren klicken. Nur vertrauenswürdige DLLs installieren.|Copia la carpeta del complemento en la de widgets y pulsa Actualizar. Usa solo DLL de confianza.|Copiez le dossier de l’extension dans celui des widgets et cliquez sur Mettre à jour. Utilisez des DLL fiables.|Copia la cartella del plugin nella cartella widget e premi Aggiorna. Installa solo DLL affidabili.|Copie a pasta da extensão para a de widgets e clique em Atualizar. Use apenas DLLs confiáveis.|将插件文件夹复制到小组件目录，然后点击“更新”。只安装可信的 DLL。
+Полностью скрывать панель в играх|Hide the dock in games|Leiste in Spielen ausblenden|Ocultar la barra en juegos|Masquer la barre en jeu|Nascondi la barra nei giochi|Ocultar a barra em jogos|玩游戏时完全隐藏程序坞
+Название приложения или путь к .exe|App name or path to .exe|App-Name oder Pfad zur EXE|Nombre o ruta al .exe|Nom ou chemin du .exe|Nome o percorso .exe|Nome ou caminho do .exe|应用名或 .exe 路径
+Приложение для правила|App for rule|App für Regel|App de la regla|Appli de la règle|App per la regola|App da regra|规则应用
+Выберите приложение|Choose an app|App auswählen|Elegir app|Choisir une appli|Scegli app|Escolher app|选择应用
+скрывать|hide|ausblenden|ocultar|masquer|nascondi|ocultar|隐藏
+разрешить|allow|zulassen|permitir|autoriser|consenti|permitir|允许
+Убрать правило|Remove rule|Regel entfernen|Quitar regla|Retirer la règle|Elimina regola|Remover regra|移除规则
+Скрывать|Hide|Ausblenden|Ocultar|Masquer|Nascondi|Ocultar|隐藏
+Скрывать для приложения|Hide for this app|Für diese App ausblenden|Ocultar en esta app|Masquer pour cette appli|Nascondi per questa app|Ocultar neste app|在此应用中隐藏
+Разрешить панель|Allow dock|Leiste zulassen|Permitir barra|Autoriser la barre|Consenti barra|Permitir barra|允许显示
+Разрешить для приложения|Allow for this app|Für diese App zulassen|Permitir en esta app|Autoriser pour cette appli|Consenti per questa app|Permitir neste app|在此应用中允许
+Загрузка приложений…|Loading apps…|Apps werden geladen…|Cargando apps…|Chargement des applis…|Caricamento app…|Carregando apps…|正在加载应用…
+Приложения не найдены|No apps found|Keine Apps gefunden|Sin resultados|Aucune appli trouvée|Nessuna app trovata|Nenhum app encontrado|未找到应用
+Укажите полный путь к файлу .exe|Enter the full .exe path|Vollständigen EXE-Pfad eingeben|Escribe la ruta completa al .exe|Indiquez le chemin complet du .exe|Inserisci il percorso completo .exe|Digite o caminho completo do .exe|请输入 .exe 文件的完整路径
+Проверка файла…|Checking file…|Datei wird geprüft…|Verificando archivo…|Vérification du fichier…|Verifica file…|Verificando arquivo…|正在检查文件…
+Файл не найден|File not found|Datei nicht gefunden|Archivo no encontrado|Fichier introuvable|File non trovato|Arquivo não encontrado|找不到文件
+Найти приложение|Find an app|App suchen|Buscar app|Chercher une appli|Trova app|Buscar app|查找应用
+Музыка|Music|Musik|Música|Musique|Musica|Música|音乐
+Загрузка CPU|CPU usage|CPU-Auslastung|Uso de CPU|Utilisation CPU|Utilizzo CPU|Uso da CPU|CPU 使用率
+Загрузка GPU|GPU usage|GPU-Auslastung|Uso de GPU|Utilisation GPU|Utilizzo GPU|Uso da GPU|GPU 使用率
+Заряд батареи|Battery level|Akkustand|Nivel de batería|Niveau de batterie|Livello batteria|Nível da bateria|电池电量
+Зарядка|Charging|Lädt|Cargando|Charge|In carica|Carregando|充电中
+Батарея|Battery|Akku|Batería|Batterie|Batteria|Bateria|电池
+Раскладка клавиатуры|Keyboard layout|Tastaturlayout|Distribución del teclado|Disposition du clavier|Layout tastiera|Layout do teclado|键盘布局
+Вернуть на панель|Return to dock|Zurück zur Leiste|Volver a la barra|Remettre sur la barre|Riporta sulla barra|Voltar à barra|放回程序坞
+Музыкальный виджет|Music widget|Musik-Widget|Widget de música|Widget musique|Widget musica|Widget de música|音乐组件
+Перетащите за название|Drag by the title|Am Titel ziehen|Arrastra por el título|Faites glisser le titre|Trascina il titolo|Arraste pelo título|拖动标题移动
+Потяните за название, чтобы вынести на экран|Drag the title to the desktop|Titel auf den Desktop ziehen|Arrastra el título al escritorio|Glissez le titre sur le bureau|Trascina il titolo sul desktop|Arraste o título para a área de trabalho|将标题拖到桌面
+Только во время воспроизведения|Only during playback|Nur bei Wiedergabe|Solo al reproducir|Pendant la lecture uniquement|Solo durante la riproduzione|Somente durante a reprodução|仅在播放时显示
+При паузе плеер исчезнет и вернётся, когда музыка или видео продолжит играть.|Hide on pause and show again when audio or video resumes.|Bei Pause ausblenden und bei Wiedergabe wieder anzeigen.|Ocultar al pausar y mostrar al reanudar audio o vídeo.|Masquer en pause et afficher à la reprise de la lecture.|Nascondi in pausa e mostra alla ripresa di audio o video.|Ocultar em pausa e exibir ao retomar áudio ou vídeo.|暂停时隐藏，恢复播放音乐或视频时显示。
+Показывать текст песни|Show lyrics|Songtexte anzeigen|Mostrar letra|Afficher les paroles|Mostra testo|Mostrar letra|显示歌词
+Вместо названия появится текущая строка. Для поиска текста GlassBar передаст LRCLIB название и имя исполнителя. Длительность сверяется на компьютере.|Show the current lyric instead of the title. GlassBar sends the title and artist to LRCLIB. Duration is checked locally.|Aktuelle Zeile statt Titel anzeigen. GlassBar sendet Titel und Interpret an LRCLIB. Die Dauer wird lokal geprüft.|Muestra la letra en lugar del título. GlassBar envía título y artista a LRCLIB. La duración se comprueba localmente.|Afficher les paroles à la place du titre. GlassBar envoie le titre et l’artiste à LRCLIB. La durée est vérifiée localement.|Mostra il testo al posto del titolo. GlassBar invia titolo e artista a LRCLIB. La durata è verificata in locale.|Exibe a letra no lugar do título. GlassBar envia o título e o artista ao LRCLIB. A duração é verificada localmente.|用当前歌词替换标题。GlassBar 会向 LRCLIB 发送歌曲名和歌手名，时长在本机核对。
+Нет воспроизведения|Nothing playing|Keine Wiedergabe|Sin reproducción|Pas de lecture|Nessuna riproduzione|Nada tocando|未播放
+Предыдущий трек|Previous track|Vorheriger Titel|Pista anterior|Piste précédente|Brano precedente|Faixa anterior|上一首
+Пауза|Pause|Pause|Pausa|Pause|Pausa|Pausar|暂停
+Воспроизвести|Play|Abspielen|Reproducir|Lecture|Riproduci|Reproduzir|播放
+Следующий трек|Next track|Nächster Titel|Pista siguiente|Piste suivante|Brano successivo|Próxima faixa|下一首
+Ищу текст песни…|Finding lyrics…|Suche Songtext…|Buscando letra…|Recherche des paroles…|Ricerca testo…|Buscando letra…|正在查找歌词…
+Сервис текста временно недоступен|Lyrics service unavailable|Songtextdienst nicht verfügbar|Servicio de letras no disponible|Service de paroles indisponible|Servizio testi non disponibile|Serviço de letras indisponível|歌词服务暂不可用
+Нет текста с синхронизацией|No synced lyrics|Kein synchroner Text|Sin letra sincronizada|Pas de paroles synchronisées|Nessun testo sincronizzato|Sem letra sincronizada|没有同步歌词
+Плеер не передаёт позицию|Playback position unavailable|Wiedergabeposition fehlt|Posición no disponible|Position indisponible|Posizione non disponibile|Posição indisponível|播放器未提供进度
+Примерная синхронизация · LRCLIB|Approximate sync · LRCLIB|Ungefähre Synchronisierung · LRCLIB|Sincronización aproximada · LRCLIB|Synchronisation estimée · LRCLIB|Sincronizzazione stimata · LRCLIB|Sincronização aproximada · LRCLIB|近似同步 · LRCLIB
+Текст синхронизирован · LRCLIB|Synced lyrics · LRCLIB|Synchroner Text · LRCLIB|Letra sincronizada · LRCLIB|Paroles synchronisées · LRCLIB|Testo sincronizzato · LRCLIB|Letra sincronizada · LRCLIB|同步歌词 · LRCLIB
+Проводник|File Explorer|Explorer|Explorador|Explorateur|Esplora file|Explorador|文件资源管理器
+Линия GlassBar|GlassBar line|GlassBar-Linie|Línea de GlassBar|Ligne GlassBar|Linea GlassBar|Linha GlassBar|GlassBar 细线
+Поиск|Search|Suche|Buscar|Recherche|Cerca|Pesquisar|搜索
+Закрыть|Close|Schließen|Cerrar|Fermer|Chiudi|Fechar|关闭
+Открыть|Open|Öffnen|Abrir|Ouvrir|Apri|Abrir|打开
+Запустить ещё раз|Open another window|Erneut starten|Abrir otra ventana|Relancer|Avvia di nuovo|Abrir outra janela|再次启动
+Восстановить|Restore|Wiederherstellen|Restaurar|Restaurer|Ripristina|Restaurar|还原
+Свернуть|Minimize|Minimieren|Minimizar|Réduire|Riduci|Minimizar|最小化
+Развернуть|Maximize|Maximieren|Maximizar|Agrandir|Ingrandisci|Maximizar|最大化
+Расположение файла|Open file location|Dateipfad öffnen|Abrir ubicación|Emplacement du fichier|Apri percorso file|Abrir local do arquivo|打开文件位置
+Открепить|Unpin|Lösen|Desanclar|Détacher|Rimuovi|Desafixar|取消固定
+Закрепить|Pin|Anheften|Anclar|Épingler|Fissa|Fixar|固定
+Скрыть в панели|Hide from dock|In Leiste ausblenden|Ocultar de la barra|Masquer de la barre|Nascondi nella barra|Ocultar na barra|从程序坞隐藏
+Закрыть окно|Close window|Fenster schließen|Cerrar ventana|Fermer la fenêtre|Chiudi finestra|Fechar janela|关闭窗口
+Закрыть все окна|Close all windows|Alle Fenster schließen|Cerrar todas las ventanas|Fermer toutes les fenêtres|Chiudi tutte le finestre|Fechar todas as janelas|关闭所有窗口
+Предыдущие приложения|Previous apps|Vorherige Apps|Apps anteriores|Applis précédentes|App precedenti|Apps anteriores|上一组应用
+Предыдущие виджеты|Previous widgets|Vorherige Widgets|Widgets anteriores|Widgets précédents|Widget precedenti|Widgets anteriores|上一组组件
+Следующие приложения|Next apps|Nächste Apps|Apps siguientes|Applis suivantes|App successive|Próximos apps|下一组应用
+Следующие виджеты|Next widgets|Nächste Widgets|Widgets siguientes|Widgets suivants|Widget successivi|Próximos widgets|下一组组件
+Блокировка|Lock|Sperren|Bloquear|Verrouiller|Blocca|Bloquear|锁定
+Не удалось заблокировать Windows.|Could not lock Windows.|Windows konnte nicht gesperrt werden.|No se pudo bloquear Windows.|Impossible de verrouiller Windows.|Impossibile bloccare Windows.|Não foi possível bloquear o Windows.|无法锁定 Windows。
+Питание|Power|Ein/Aus|Encendido|Alimentation|Alimentazione|Energia|电源
+Сон|Sleep|Energie sparen|Suspender|Veille|Sospendi|Suspender|睡眠
+Перезагрузка|Restart|Neu starten|Reiniciar|Redémarrer|Riavvia|Reiniciar|重启
+Выключение|Shut down|Herunterfahren|Apagar|Arrêter|Arresta|Desligar|关机
+Перезагрузить|Restart|Neu starten|Reiniciar|Redémarrer|Riavvia|Reiniciar|重启
+Выключить|Shut down|Herunterfahren|Apagar|Arrêter|Arresta|Desligar|关机
+Перезагрузить компьютер?|Restart PC?|PC neu starten?|¿Reiniciar el equipo?|Redémarrer le PC ?|Riavviare il PC?|Reiniciar o PC?|重启电脑？
+Выключить компьютер?|Shut down PC?|PC herunterfahren?|¿Apagar el equipo?|Arrêter le PC ?|Spegnere il PC?|Desligar o PC?|关闭电脑？
+Сохраните изменения в открытых приложениях.|Save changes in your open apps.|Änderungen in offenen Apps speichern.|Guarda los cambios en las apps abiertas.|Enregistrez les modifications en cours.|Salva le modifiche nelle app aperte.|Salve as alterações nos apps abertos.|请保存打开的应用中的更改。
+Отмена|Cancel|Abbrechen|Cancelar|Annuler|Annulla|Cancelar|取消
+Очистить запрос|Clear search|Suche löschen|Borrar búsqueda|Effacer la recherche|Cancella ricerca|Limpar pesquisa|清空搜索
+Настройки трея Windows|Windows tray settings|Infobereich einstellen|Ajustes de la bandeja|Paramètres de la zone de notification|Impostazioni area di notifica|Configurações da bandeja|Windows 托盘设置
+Загрузка значков…|Loading icons…|Symbole werden geladen…|Cargando iconos…|Chargement des icônes…|Caricamento icone…|Carregando ícones…|正在加载图标…
+Открыть в Windows  ↗|Open in Windows  ↗|In Windows öffnen  ↗|Abrir en Windows  ↗|Ouvrir dans Windows  ↗|Apri in Windows  ↗|Abrir no Windows  ↗|在 Windows 中打开  ↗
+Открыть трей Windows|Open Windows tray|Infobereich öffnen|Abrir bandeja de Windows|Ouvrir la zone de notification|Apri area di notifica|Abrir bandeja do Windows|打开 Windows 托盘
+Нет доступных значков|No icons available|Keine Symbole verfügbar|Sin iconos disponibles|Aucune icône disponible|Nessuna icona disponibile|Sem ícones disponíveis|没有可用图标
+Меню значка недоступно. Попробуйте «Открыть в Windows».|Icon menu unavailable. Try Open in Windows.|Menü nicht verfügbar. In Windows öffnen.|Menú no disponible. Prueba Abrir en Windows.|Menu indisponible. Essayez Ouvrir dans Windows.|Menu non disponibile. Prova Apri in Windows.|Menu indisponível. Tente Abrir no Windows.|图标菜单不可用。请尝试在 Windows 中打开。
+Не удалось получить значки. Откройте трей Windows.|Could not load icons. Open the Windows tray.|Symbole nicht geladen. Windows-Infobereich öffnen.|Error al cargar iconos. Abre la bandeja de Windows.|Icônes indisponibles. Ouvrez la zone de notification.|Icone non disponibili. Apri l’area di notifica.|Erro ao carregar ícones. Abra a bandeja do Windows.|无法加载图标。请打开 Windows 托盘。
+Громкость|Volume|Lautstärke|Volumen|Volume|Volume|Volume|音量
+Выключить звук|Mute|Stummschalten|Silenciar|Couper le son|Disattiva audio|Silenciar|静音
+Включить звук|Unmute|Ton einschalten|Activar sonido|Activer le son|Attiva audio|Ativar som|取消静音
+Системная громкость|System volume|Systemlautstärke|Volumen del sistema|Volume système|Volume di sistema|Volume do sistema|系统音量
+Параметры звука|Sound settings|Soundeinstellungen|Ajustes de sonido|Paramètres audio|Impostazioni audio|Configurações de som|声音设置
+Яркость|Brightness|Helligkeit|Brillo|Luminosité|Luminosità|Brilho|亮度
+Параметры экрана|Display settings|Anzeigeeinstellungen|Ajustes de pantalla|Paramètres d’affichage|Impostazioni schermo|Configurações de tela|显示设置
+Яркость экрана|Display brightness|Bildschirmhelligkeit|Brillo de pantalla|Luminosité de l’écran|Luminosità schermo|Brilho da tela|屏幕亮度
+Недоступно|Unavailable|Nicht verfügbar|No disponible|Indisponible|Non disponibile|Indisponível|不可用
+Без звука|Muted|Stumm|Silenciado|Muet|Disattivato|Sem som|已静音
+Колёсико меняет громкость|Scroll to adjust volume|Lautstärke per Mausrad ändern|Usa la rueda para ajustar el volumen|Molette pour régler le volume|Usa la rotella per il volume|Role para ajustar o volume|滚动调整音量
+Нет устройства вывода|No output device|Kein Ausgabegerät|Sin dispositivo de salida|Aucune sortie audio|Nessuna uscita audio|Sem dispositivo de saída|无输出设备
+Назад|Back|Zurück|Volver|Retour|Indietro|Voltar|返回
+Устройства и сети|Devices and networks|Geräte und Netzwerke|Dispositivos y redes|Appareils et réseaux|Dispositivi e reti|Dispositivos e redes|设备和网络
+Параметры|Settings|Einstellungen|Ajustes|Paramètres|Impostazioni|Configurações|设置
+Включено|On|Ein|Activado|Activé|Attivo|Ativado|开启
+Выключено|Off|Aus|Desactivado|Désactivé|Disattivo|Desativado|关闭
+Параметры Windows|Windows settings|Windows-Einstellungen|Ajustes de Windows|Paramètres Windows|Impostazioni Windows|Configurações do Windows|Windows 设置
+Режим полёта|Airplane mode|Flugmodus|Modo avión|Mode avion|Modalità aereo|Modo avião|飞行模式
+Доступ к радиомодулю ограничен.|Radio access restricted.|Funkzugriff eingeschränkt.|Acceso de radio limitado.|Accès radio limité.|Accesso radio limitato.|Acesso ao rádio restrito.|无线访问受限。
+Энергоэффективность|Energy saver|Energiesparen|Ahorro de energía|Économie d’énergie|Risparmio energia|Economia de energia|节能模式
+Открыть параметры Windows|Open Windows settings|Windows-Einstellungen öffnen|Abrir ajustes de Windows|Ouvrir les paramètres Windows|Apri impostazioni Windows|Abrir configurações do Windows|打开 Windows 设置
+Обновить сети|Refresh networks|Netzwerke aktualisieren|Actualizar redes|Actualiser les réseaux|Aggiorna reti|Atualizar redes|刷新网络
+Параметры Wi-Fi|Wi-Fi settings|WLAN-Einstellungen|Ajustes de Wi-Fi|Paramètres Wi-Fi|Impostazioni Wi-Fi|Configurações de Wi-Fi|Wi-Fi 设置
+Поиск сетей…|Finding networks…|Netzwerksuche…|Buscando redes…|Recherche de réseaux…|Ricerca reti…|Buscando redes…|正在搜索网络…
+Сети не найдены|No networks found|Keine Netzwerke gefunden|Sin redes|Aucun réseau|Nessuna rete|Nenhuma rede|未找到网络
+Список сетей недоступен|Network list unavailable|Netzwerkliste nicht verfügbar|Lista de redes no disponible|Liste des réseaux indisponible|Elenco reti non disponibile|Lista de redes indisponível|网络列表不可用
+Подключение в Windows|Connect in Windows|In Windows verbinden|Conectar en Windows|Connexion via Windows|Connetti in Windows|Conectar no Windows|在 Windows 中连接
+Пароль сети|Network password|Netzwerkkennwort|Contraseña de red|Mot de passe réseau|Password di rete|Senha da rede|网络密码
+Отключиться|Disconnect|Trennen|Desconectar|Se déconnecter|Disconnetti|Desconectar|断开
+Подключиться|Connect|Verbinden|Conectar|Se connecter|Connetti|Conectar|连接
+Отключение…|Disconnecting…|Trennen…|Desconectando…|Déconnexion…|Disconnessione…|Desconectando…|正在断开…
+Подключение…|Connecting…|Verbinden…|Conectando…|Connexion…|Connessione…|Conectando…|正在连接…
+Подключено|Connected|Verbunden|Conectado|Connecté|Connesso|Conectado|已连接
+Отключено|Disconnected|Getrennt|Desconectado|Déconnecté|Disconnesso|Desconectado|未连接
+Защищено|Secured|Gesichert|Segura|Sécurisé|Protetta|Protegida|安全
+Открытая сеть|Open network|Offenes Netzwerk|Red abierta|Réseau ouvert|Rete aperta|Rede aberta|开放网络
+Windows не подтвердила подключение. Проверьте пароль и доступность сети.|Connection not confirmed. Check the password and network availability.|Verbindung nicht bestätigt. Kennwort und Netzwerk prüfen.|Sin conexión confirmada. Comprueba la contraseña y la red.|Connexion non confirmée. Vérifiez le mot de passe et le réseau.|Connessione non confermata. Controlla password e rete.|Conexão não confirmada. Verifique a senha e a rede.|Windows 未确认连接。请检查密码和网络。
+Параметры Bluetooth|Bluetooth settings|Bluetooth-Einstellungen|Ajustes de Bluetooth|Paramètres Bluetooth|Impostazioni Bluetooth|Configurações de Bluetooth|蓝牙设置
+Поиск устройств…|Finding devices…|Gerätesuche…|Buscando dispositivos…|Recherche d’appareils…|Ricerca dispositivi…|Buscando dispositivos…|正在搜索设备…
+Сопряжено|Paired|Gekoppelt|Emparejado|Couplé|Associato|Pareado|已配对
+Доступно|Available|Verfügbar|Disponible|Disponible|Disponibile|Disponível|可用
+Управление подключением|Manage connection|Verbindung verwalten|Gestionar conexión|Gérer la connexion|Gestisci connessione|Gerenciar conexão|管理连接
+Подключиться в Windows|Connect in Windows|In Windows verbinden|Conectar en Windows|Connexion via Windows|Connetti in Windows|Conectar no Windows|在 Windows 中连接
+Сопрячь|Pair|Koppeln|Emparejar|Coupler|Associa|Parear|配对
+Сопряжение|Pairing|Kopplung|Emparejamiento|Couplage|Associazione|Pareamento|配对
+Устройства не найдены|No devices found|Keine Geräte gefunden|Sin dispositivos|Aucun appareil|Nessun dispositivo|Nenhum dispositivo|未找到设备

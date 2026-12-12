@@ -1,0 +1,50 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWinUI>true</UseWinUI>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <WindowsPackageType>None</WindowsPackageType>
+    <WindowsAppSDKSelfContained Condition="'$(GlassBarBundle)'=='true'">true</WindowsAppSDKSelfContained>
+    <WindowsAppSDKSelfContained Condition="'$(GlassBarBundle)'!='true'">false</WindowsAppSDKSelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <Version>1.2.0</Version>
+    <ApplicationIcon>GlassBar.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishReadyToRun>false</PublishReadyToRun>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="GlassBar.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Compile Include="../Shared/Language.cs" />
+    <Compile Include="../Shared/Quality.cs" />
+    <EmbeddedResource Include="../Shared/languages.txt" LogicalName="GlassBar.languages" />
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <PackageReference Include="Interop.UIAutomationClient" Version="10.19041.0" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <PackageReference Include="Velopack" Version="1.2.161" />
+    <AssemblyMetadata Include="GitHubRepository" Value="$(GlassBarRepository)" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="1.8.260921001" />
+    <ProjectReference Include="../GlassBar.WidgetSdk/GlassBar.WidgetSdk.csproj" />
+    <ProjectReference Include="../GlassBar.Music/GlassBar.Music.csproj" />
+    <ProjectReference
+      Include="../GlassBar.Guard/GlassBar.Guard.csproj"
+      ReferenceOutputAssembly="false"
+    />
+    <Compile Include="../Shared/ShellNative.cs" Link="ShellNative.cs" />
+    <Compile Include="../Shared/DockLayout.cs" Link="DockLayout.cs" />
+  </ItemGroup>
+  <Target Name="IncludeGuard" AfterTargets="Build">
+    <ItemGroup>
+      <GuardFiles
+        Include="../GlassBar.Guard/bin/$(Configuration)/net8.0/GlassBar.Guard.*"
+        Exclude="../GlassBar.Guard/bin/$(Configuration)/net8.0/*.pdb"
+      />
+    </ItemGroup>
+    <Copy SourceFiles="@(GuardFiles)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="PublishDesktopFiles" AfterTargets="Publish">
+    <Copy SourceFiles="$(OutDir)App.xbf;$(OutDir)$(AssemblyName).pri" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(GuardFiles)" DestinationFolder="$(PublishDir)" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

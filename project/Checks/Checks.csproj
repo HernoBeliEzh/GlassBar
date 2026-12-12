@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Velopack" Version="1.2.161" />
+    <EmbeddedResource Include="../Shared/languages.txt" LogicalName="GlassBar.languages" />
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+    <ProjectReference Include="../WidgetTemplate/WidgetTemplate.csproj" />
+    <Compile Include="../Shared/*.cs" />
+    <Compile Include="../GlassBar/Spectrum.cs" />
+    <PackageReference Include="NAudio.Core" Version="2.2.1" />
+    <Compile Include="../GlassBar/Preferences.cs" />
+    <Compile Include="../GlassBar/Wifi.cs" />
+    <Compile Include="../GlassBar/LoadCounter.cs" />
+    <Compile Include="../GlassBar.Music/Lyrics.cs" />
+    <ProjectReference Include="../GlassBar.WidgetSdk/GlassBar.WidgetSdk.csproj" />
+  </ItemGroup>
+</Project>

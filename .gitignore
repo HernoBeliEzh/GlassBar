@@ -1,0 +1,21 @@
+# Keep development captures and local release exports private.
+/docs/audit-*/
+/docs/trailer/
+/docs/GlassBar.png
+/docs/Quality.png
+/docs/Desktop.png
+/docs/Widgets.png
+**/bin/
+**/obj/
+**/.vs/
+**/artifacts/
+*.user
+*.suo
+*.log
+*.pfx
+*.snk
+*.key
+.env
+.env.*
+Thumbs.db
+Desktop.ini
