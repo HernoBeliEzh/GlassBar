@@ -8,7 +8,7 @@ GlassBar — плавающая панель задач для Windows 11 x64 н
 
 ## GlassBar Desktop
 
-Скачайте [GlassBar.Desktop-win-Setup.exe](https://github.com/HernoBeliEzh/GlassBar/releases/latest/download/GlassBar.Desktop-win-Setup.exe) со [страницы выпуска](https://github.com/HernoBeliEzh/GlassBar/releases/latest). Версия 1.2.0 без цифровой подписи. Установщик для Windows 11 x64 содержит Windows App SDK, создаёт ярлыки в меню «Пуск» и на рабочем столе. Для недостающих .NET Desktop Runtime 8 или Visual C++ Runtime потребуется подключение к интернету.
+Скачайте [GlassBar.Desktop-win-Setup.exe](https://github.com/HernoBeliEzh/GlassBar/releases/latest/download/GlassBar.Desktop-win-Setup.exe) со [страницы выпуска](https://github.com/HernoBeliEzh/GlassBar/releases/latest). Версия 1.0.0 без цифровой подписи. Установщик для Windows 11 x64 содержит Windows App SDK, создаёт ярлыки в меню «Пуск» и на рабочем столе. Для недостающих .NET Desktop Runtime 8 или Visual C++ Runtime потребуется подключение к интернету.
 
 При первом интерактивном запуске окно GlassBar Desktop появляется по центру поверх обычных окон. Начальный экран всегда на английском. Выберите язык и нажмите **Continue**. Следующий экран показывает три режима, рекомендацию и характеристики компьютера. Кнопка **Назад** позволяет изменить язык. GlassBar запоминает оба ответа после нажатия **Запустить GlassBar**.
 

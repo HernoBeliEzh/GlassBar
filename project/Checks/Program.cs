@@ -31,7 +31,7 @@ if (feed >= 0)
     {
         var locator = new Velopack.Locators.TestVelopackLocator(
             "GlassBar.Desktop",
-            "1.0.0",
+            "0.9.0",
             temp.FullName
         );
         var manager = new Velopack.UpdateManager(source, null, locator);
@@ -69,7 +69,7 @@ var oldProfile = System.Text.Json.JsonSerializer.Deserialize<Preferences>(
 )!;
 Check(
     oldProfile.Fast && !oldProfile.SetupCompleted && oldProfile.Theme == "Графит",
-    "1.1 profile keeps Fast and awaits setup"
+    "Legacy profile keeps Fast and awaits setup"
 );
 foreach (var quality in Enum.GetValues<QualityLevel>())
 {

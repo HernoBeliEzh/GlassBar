@@ -7,7 +7,7 @@
     <WindowsAppSDKSelfContained Condition="'$(GlassBarBundle)'=='true'">true</WindowsAppSDKSelfContained>
     <WindowsAppSDKSelfContained Condition="'$(GlassBarBundle)'!='true'">false</WindowsAppSDKSelfContained>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
-    <Version>1.2.0</Version>
+    <Version>1.0.0</Version>
     <ApplicationIcon>GlassBar.ico</ApplicationIcon>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <PublishTrimmed>false</PublishTrimmed>

@@ -36,7 +36,7 @@ internal sealed class Preferences
     internal bool LiveBlur => Quality == QualityLevel.Perfect;
     internal static bool HasProfile => File.Exists(FileName);
 
-    // Import 1.1 profiles once without writing the obsolete switch back.
+    // Import development profiles once without writing the obsolete switch back.
     [JsonPropertyName("Fast")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public bool? LegacyFast

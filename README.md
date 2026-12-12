@@ -8,7 +8,7 @@
 
 ## Get started
 
-1. Download **GlassBar.Desktop-win-Setup.exe** from Releases. Version 1.2.0 is unsigned. Windows may show an unknown publisher warning. The release includes SHA-256 checksums. Setup may need internet access to install the .NET 8 Desktop Runtime and Visual C++ runtime.
+1. Download **GlassBar.Desktop-win-Setup.exe** from Releases. Version 1.0.0 is unsigned. Windows may show an unknown publisher warning. The release includes SHA-256 checksums. Setup may need internet access to install the .NET 8 Desktop Runtime and Visual C++ runtime.
 2. Pick a language and a graphics profile. **Fast** turns off blur and spectrum rendering. **Balance** keeps transitions and limits the spectrum to 30 fps. **Perfect** adds acrylic blur and light that follows your pointer.
 3. Open **Super** on the left of the dock for apps, Wi-Fi, Bluetooth, power and settings. Launch GlassBar again to open the desktop controls.
 
@@ -48,7 +48,7 @@ dotnet run --project ./Checks -c Release
 & ./GlassBar/bin/Release/net8.0-windows10.0.22621.0/win-x64/GlassBar.exe
 ```
 
-To package a local installer, run `./tools/Publish-GlassBar.ps1 -Version 1.2.0` from `project`. Local builds have no update source unless you supply `-Repository owner/repo`. See [release instructions](docs/releases.md).
+To package a local installer, run `./tools/Publish-GlassBar.ps1 -Version 1.0.0` from `project`. Local builds have no update source unless you supply `-Repository owner/repo`. See [release instructions](docs/releases.md).
 
 ## Data and updates
 
